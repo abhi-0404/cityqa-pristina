@@ -112,6 +112,8 @@ unreliable at both, so we keep them out of those jobs. Every answer is checkable
 form), run locally with llama.cpp. The prototype runs on a laptop with a 4 GB graphics card. A machine without a
 graphics card also works, more slowly.
 
+**How we incorporate GENIE.AI.** GENIE.AI, ITU's open-source framework for public-sector generative AI (built on GovStack, deployable on premises), is the platform the pilot runs on. GENIE.AI provides the planner-facing layer: the assistant interface, sign-in and roles for authorised planners, conversation history and the deployment on the municipal server. Our engine plugs in behind it as the answering service for route-review questions: GENIE.AI passes the planner's question to it, and it returns the cited answer, the review flags and the memo. The open model is served locally for both, so no data leaves the city. In month 2 GENIE.AI is installed on the municipal server following ITU's installation guide and our engine is connected as its route-review service; month 3 is buffer.
+
 **What we have measured (all on synthetic data, scored by our own scripts):**
 - **Pristina evaluation set, 50 questions** (Albanian 17, Serbian Latin 10, Serbian Cyrillic 9, English 14): the
   general engine alone scored 0.44; with the planner tools, 1.00. We wrote these questions from templates, so
@@ -236,6 +238,7 @@ handles Ukrainian and Macedonian; planner question templates exist today for Alb
 | Albanian and Serbian quality, in both scripts | Tested today on all four language forms; the month 1 test set is written by planners in each language |
 | Flags reflect complaint bias | Complaint flags listed with punctuality and coverage flags, never alone; thresholds reviewed with planners |
 | Dependence on one vendor | Open source, documented, reproducible from setup scripts, runs on ordinary hardware |
+| GENIE.AI integration takes longer than planned | Our engine already runs on its own with a planner page, so the pilot is not blocked; the connection is a thin service interface |
 
 ## 10. Open source and licences
 *Criterion: Impact Potential (open-source design) and rule 9. Target: 60-100 words.*

@@ -1,0 +1,51 @@
+id,lang,question,expected_answer,answer_type,source_files
+PQ01,sq,Sa për qind e udhëtimeve ishin në kohë në linjën 2 gjatë javës që fillon më 2026-11-16? (rrumbullakosur në një shifër dhjetore),63.0,number,punctuality.csv
+PQ02,en,What percentage of trips ran on time on line 5 in the week starting 2026-10-12? (rounded to one decimal),80.5,number,punctuality.csv
+PQ03,sr-Latn,Koliko procenata vožnji je bilo na vreme na liniji 7 u nedelji koja počinje 2026-11-23? (zaokruženo na jednu decimalu),70.0,number,punctuality.csv
+PQ04,sq,Sa ishte vonesa mesatare në minuta e linjës 4 në javën që fillon më 2026-09-21? (rrumbullakosur në një shifër dhjetore),1.8,number,punctuality.csv
+PQ05,sr-Cyrl,Колико је било просечно кашњење у минутима на линији 1 у недељи која почиње 2026-11-09? (заокружено на једну децималу),2.4,number,punctuality.csv
+PQ06,en,Which line (line number) had the lowest on-time share in the week starting 2026-10-05?,2,text,punctuality.csv
+PQ07,sq,Cila linjë (numri i linjës) kishte përqindjen më të ulët të udhëtimeve në kohë në javën që fillon më 2026-11-23?,2,text,punctuality.csv
+PQ08,sr-Latn,Koje linije su imale manje od 75% vožnji na vreme u nedelji koja počinje 2026-11-23? (brojevi linija),2; 7,list,punctuality.csv
+PQ09,sq,Sa ankesa janë regjistruar gjithsej për linjën 5?,22,number,complaints.csv
+PQ10,en,How many complaints were recorded in total for line 3?,17,number,complaints.csv
+PQ11,sr-Cyrl,Колико је укупно притужби евидентирано за линију 8?,9,number,complaints.csv
+PQ12,sq,Sa ankesa kanë kategorinë «delay»?,26,number,complaints.csv
+PQ13,en,How many complaints have the category 'safety'?,5,number,complaints.csv
+PQ14,sr-Latn,Koliko pritužbi ima kategoriju „cleanliness“?,7,number,complaints.csv
+PQ15,sr-Cyrl,Колико притужби има категорију „coverage_gap“?,3,number,complaints.csv
+PQ16,sq,Sa ankesa janë shkruar në gjuhën me kod «sr-Cyrl»?,13,number,complaints.csv
+PQ17,sr-Latn,Koliko je pritužbi napisano na jeziku sa oznakom „en“?,16,number,complaints.csv
+PQ18,en,How many complaints are written in the language coded 'sq'?,72,number,complaints.csv
+PQ19,sq,Cili stacion ka numrin më të madh të ankesave? (emri i stacionit),Sheshi Nëna Terezë,text,complaints.csv;stops.txt
+PQ20,sr-Cyrl,Која станица има највише притужби? (назив станице),Sheshi Nëna Terezë,text,complaints.csv;stops.txt
+PQ21,sq,Sa ankesa janë regjistruar për stacionin Dragodan Veri?,9,number,complaints.csv;stops.txt
+PQ22,sr-Latn,Koliko je pritužbi evidentirano za stanicu Čaglavica?,3,number,complaints.csv;stops.txt
+PQ23,en,How many complaints were recorded for the stop Gërmia?,7,number,complaints.csv;stops.txt
+PQ24,sq,Sa ankesa janë regjistruar për linjën 5 midis 2026-11-01 dhe 2026-11-30 (përfshirë)?,16,number,complaints.csv
+PQ25,en,How many complaints were recorded for line 2 between 2026-11-01 and 2026-11-30 (inclusive)?,7,number,complaints.csv
+PQ26,sr-Cyrl,Колико је притужби евидентирано за линију 8 између 2026-11-01 и 2026-11-30 (укључено)?,4,number,complaints.csv
+PQ27,sq,Sa është numri maksimal i automjeteve në orë i regjistruar te kryqëzimi Hyrja e Hajvalisë?,1013,number,traffic_counts.csv
+PQ28,en,What is the highest hourly vehicle count recorded at the junction Rrethi i Veternikut?,723,number,traffic_counts.csv
+PQ29,sr-Latn,"Kolika je prosečna brzina na raskrsnici Hyrja e Hajvalise u 8 časova, prosek svih dana? (zaokruženo na jednu decimalu)",14.4,number,traffic_counts.csv
+PQ30,sr-Cyrl,"Колика је просечна брзина на раскрсници Шеши Нена Терезе у 17 часова, просек свих дана? (заокружено на једну децималу)",21.9,number,traffic_counts.csv
+PQ31,sq,Sa automjete gjithsej janë regjistruar te kryqëzimi Bulevardi Bill Clinton - Rruga Fehmi Agani më 2026-11-19?,11126,number,traffic_counts.csv
+PQ32,en,What is the estimated population of the new zone Veternik Jug?,4200,number,new_zones.geojson
+PQ33,sq,Sa është popullsia totale e vlerësuar e të gjitha zonave të reja së bashku?,16200,number,new_zones.geojson
+PQ34,sr-Latn,Koje nove stambene zone nemaju nijednu stanicu u krugu od 400 m? (nazivi zona),Hajvalia Lindje; Matiçan Veri; Veternik Jug,list,new_zones.geojson;stops.txt
+PQ35,en,Which new residential zones have no stop within 400 m? (zone names),Hajvalia Lindje; Matiçan Veri; Veternik Jug,list,new_zones.geojson;stops.txt
+PQ36,sr-Cyrl,Колико нових стамбених зона има бар једну станицу у кругу од 400 м?,3,number,new_zones.geojson;stops.txt
+PQ37,sq,"Sa është intervali mesatar i planifikuar në orët e pikut, në minuta, për linjën 4? (orët e pikut 06:30-09:00 dhe 15:30-18:00; rrumbullakosur në një shifër dhjetore)",25.0,number,trips.txt;stop_times.txt
+PQ38,en,What is the mean scheduled headway in minutes at peak for line 8? (peak hours 06:30-09:00 and 15:30-18:00; rounded to one decimal),15.0,number,trips.txt;stop_times.txt
+PQ39,sr-Latn,"Koliki je prosečni planirani razmak u špicu, u minutima, za liniju 1? (špic 06:30-09:00 i 15:30-18:00; zaokruženo na jednu decimalu)",8.0,number,trips.txt;stop_times.txt
+PQ40,sq,Cilat linja kanë interval mesatar të planifikuar mbi 15 minuta në orët e pikut? (orët e pikut 06:30-09:00 dhe 15:30-18:00; numrat e linjave),4,list,trips.txt;stop_times.txt
+PQ41,sq,Si quhet stacioni Çagllavica në serbisht?,Čaglavica,text,stops.txt
+PQ42,en,What is the Serbian name of the stop Graçanica?,Gračanica,text,stops.txt
+PQ43,sr-Latn,U koliko sati polazi prvi autobus linije 6 sa prve stanice u smeru 0?,05:42:00,text,trips.txt;stop_times.txt
+PQ44,sr-Cyrl,Колико полазака има линија 4 током дана у смеру 0?,29,number,trips.txt;stop_times.txt
+PQ45,en,How many different stops does line 2 serve?,9,number,trips.txt;stop_times.txt;stops.txt
+PQ46,sq,Sa pasagjerë hipën në stacionin Dardania 1 gjatë javës së kaluar?,insufficient information,insufficient,stops.txt
+PQ47,en,What percentage of trips ran on time on line 9 in the week starting 2026-11-16?,insufficient information,insufficient,routes.txt;punctuality.csv
+PQ48,sr-Latn,Koliko procenata vožnji je bilo na vreme na liniji 3 u nedelji koja počinje 2026-01-05?,insufficient information,insufficient,punctuality.csv
+PQ49,sr-Cyrl,Какво је расположење грађана на Фејсбуку о линији 5?,insufficient information,insufficient,complaints.csv
+PQ50,sq,Sa është popullsia e vlerësuar e zonës së re Z9?,insufficient information,insufficient,new_zones.geojson

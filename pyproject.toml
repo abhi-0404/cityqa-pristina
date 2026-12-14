@@ -1,0 +1,30 @@
+[project]
+name = "cityqa"
+version = "0.1.0"
+description = "Tool-routed RAG over city documents for the GenAI for Good Challenge (Cities Edition)"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "pandas",
+    "openpyxl",
+    "numpy",
+    "shapely",
+    "requests",
+    "bm25s",
+    "ijson",
+    "pyproj",
+    "pytest",
+    "fastembed>=0.9.1",
+    "pypdfium2==4.30.1",
+    "pdfplumber==0.11.6",
+    "pdfminer-six==20250327",
+    "fastapi==0.165.0",
+    "uvicorn==0.34.2",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

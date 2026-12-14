@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Route Evidence Assistant (SYNTHETIC DEMO DATA)</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #ffffff; --ink: #14202b; --muted: #4a5a68; --line: #c9d2da;
+    --brand: #0b4f8a; --brand-ink: #ffffff; --high: #a4160f; --medium: #8a4b00; --low: #2f5d1f;
+    --accept: #14683a; --dismiss: #5b2a86; --warn-bg: #ffd84d; --warn-ink: #1a1400;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.5 "Segoe UI", system-ui, Arial, sans-serif; }
+  a { color: var(--brand); }
+  :focus-visible { outline: 3px solid #1d6fd1; outline-offset: 2px; }
+  .banner { background: var(--warn-bg); color: var(--warn-ink); border-bottom: 4px solid #1a1400; padding: 10px 20px;
+            font-weight: 700; text-align: center; font-size: 1.05rem; letter-spacing: .02em; }
+  header.top { background: var(--brand); color: var(--brand-ink); padding: 14px 20px; }
+  header.top h1 { margin: 0; font-size: 1.6rem; }
+  header.top p { margin: 4px 0 0; font-size: 1rem; opacity: .95; }
+  nav { background: #fff; border-bottom: 1px solid var(--line); padding: 8px 20px; display: flex; gap: 8px; flex-wrap: wrap;
+        align-items: center; position: sticky; top: 0; z-index: 5; }
+  nav a { padding: 8px 14px; border-radius: 6px; text-decoration: none; font-weight: 600; border: 1px solid var(--line); }
+  nav a:hover { background: #eaf2fa; }
+  nav .status { margin-left: auto; font-size: .9rem; color: var(--muted); }
+  main { max-width: 1100px; margin: 0 auto; padding: 16px 20px 60px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; margin: 20px 0; }
+  section > h2 { margin: 0 0 6px; font-size: 1.4rem; }
+  .lead { color: var(--muted); margin: 0 0 14px; }
+  label.field { font-weight: 600; display: block; margin-bottom: 6px; }
+  textarea, input[type=text] { width: 100%; font: inherit; padding: 10px 12px; border: 2px solid #8794a0; border-radius: 6px;
+                               background: #fff; color: var(--ink); }
+  textarea { min-height: 76px; resize: vertical; }
+  button, .btn { font: inherit; font-weight: 600; min-height: 44px; padding: 8px 18px; border-radius: 6px; cursor: pointer;
+                 border: 2px solid var(--brand); background: var(--brand); color: var(--brand-ink); text-decoration: none;
+                 display: inline-flex; align-items: center; justify-content: center; }
+  button.ghost { background: #fff; color: var(--brand); }
+  button:disabled { opacity: .55; cursor: not-allowed; }
+  button.accept { background: var(--accept); border-color: var(--accept); }
+  button.dismiss { background: var(--dismiss); border-color: var(--dismiss); }
+  button.accept.off { background: #fff; color: var(--accept); }
+  button.dismiss.off { background: #fff; color: var(--dismiss); }
+  .examples { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 14px; }
+  .examples button { background: #fff; color: var(--brand); font-weight: 500; text-align: left; min-height: 44px; max-width: 100%; overflow-wrap: anywhere; }
+  .examples .lang { display: inline-block; background: var(--brand); color: #fff; border-radius: 4px; padding: 0 6px;
+                    margin-right: 8px; font-size: .8rem; font-weight: 700; white-space: nowrap; }
+  .row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  .answer { border-left: 6px solid var(--brand); background: #f1f7fc; padding: 12px 16px; margin-top: 16px; border-radius: 4px; }
+  .answer.offline { border-left-color: #b25e00; background: #fff6e8; }
+  .answer .text { font-size: 1.25rem; font-weight: 600; white-space: pre-wrap; margin: 4px 0 8px; }
+  .tag { display: inline-block; font-size: .8rem; font-weight: 700; border-radius: 4px; padding: 2px 8px; border: 1px solid currentColor; }
+  .tag.model { color: var(--brand); } .tag.offline { color: #8a4b00; }
+  .tag.high { color: var(--high); } .tag.medium { color: var(--medium); } .tag.low { color: var(--low); }
+  ul.evidence { list-style: none; margin: 8px 0 0; padding: 0; }
+  ul.evidence li { padding: 6px 0; border-top: 1px solid var(--line); font-size: .95rem; }
+  ul.evidence .src { font-weight: 700; font-family: Consolas, monospace; }
+  ul.evidence .loc { font-family: Consolas, monospace; color: var(--muted); }
+  .meta { color: var(--muted); font-size: .9rem; margin-top: 8px; }
+  .cards { display: grid; gap: 16px; }
+  .card { border: 1px solid var(--line); border-left-width: 8px; border-radius: 8px; padding: 14px 16px; background: #fff; }
+  .card.high { border-left-color: var(--high); } .card.medium { border-left-color: var(--medium); } .card.low { border-left-color: var(--low); }
+  .card.d-accept { background: #f0f9f3; } .card.d-dismiss { background: #f6f1fa; }
+  .card h3 { margin: 0 0 4px; font-size: 1.15rem; }
+  .card .kind { color: var(--muted); font-size: .9rem; margin-left: 6px; }
+  .review { font-weight: 700; }
+  dl.metrics { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 10px 0; }
+  dl.metrics div { min-width: 0; }
+  dl.metrics dt { font-size: .78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  dl.metrics dd { margin: 0; font-weight: 700; overflow-wrap: anywhere; }
+  details { margin: 8px 0; } summary { cursor: pointer; font-weight: 600; padding: 4px 0; }
+  .decide { margin-top: 10px; display: grid; gap: 8px; }
+  .decide .btns { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .state { font-weight: 700; }
+  .toolbar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; }
+  .counts { color: var(--muted); }
+  .note-hint { font-size: .9rem; color: var(--muted); }
+  #memo-preview { white-space: pre-wrap; overflow-wrap: anywhere; background: #f8fafc; border: 1px solid var(--line); border-radius: 6px;
+                  padding: 12px 14px; margin-top: 14px; max-height: 520px; overflow: auto; font: .9rem/1.45 Consolas, monospace; }
+  svg.map text { paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; }
+  svg.map { width: 100%; height: auto; max-height: 520px; background: #eef3f7; border: 1px solid var(--line); border-radius: 6px; }
+  .legend { display: flex; gap: 18px; flex-wrap: wrap; font-size: .9rem; margin-top: 6px; }
+  .err { color: var(--high); font-weight: 600; }
+  @media (max-width: 700px) { body { font-size: 16px; } nav .status { width: 100%; margin-left: 0; } }
+</style>
+</head>
+<body>
+<div class="banner" role="note">SYNTHETIC DEMO DATA: every number, complaint, time and zone on this page was generated by code. It does not describe the real Pristina bus network.</div>
+<header class="top">
+  <h1>Route Evidence Assistant</h1>
+  <p>Ask the data, review flagged routes, export a memo. The assistant only suggests reviews: planners decide, and nothing here changes a route.</p>
+</header>
+<nav aria-label="Sections">
+  <a href="#ask">1. Ask</a>
+  <a href="#flags">2. Review flags</a>
+  <a href="#memo">3. Export memo</a>
+  <span class="status" id="health" role="status" aria-live="polite">Checking status...</span>
+</nav>
+<main>
+
+<section id="ask" aria-labelledby="ask-h">
+  <h2 id="ask-h">1. Ask a question</h2>
+  <p class="lead">Albanian, Serbian (Latin or Cyrillic) or English. Answers cite the data file and row they came from.</p>
+  <form id="ask-form">
+    <label class="field" for="q">Your question</label>
+    <textarea id="q" name="q" maxlength="1000" placeholder="Type a question, or pick an example below"></textarea>
+    <p class="note-hint" id="examples-hint" style="margin:10px 0 0">Example questions, one per language (click one to fill the box, then press Ask):</p>
+    <div class="examples" id="examples" role="group" aria-labelledby="examples-hint"></div>
+    <div class="row">
+      <button type="submit" id="ask-btn">Ask</button>
+      <span id="ask-status" role="status" aria-live="polite" class="meta"></span>
+    </div>
+  </form>
+  <div id="answer" aria-live="polite"></div>
+</section>
+
+<section id="flags" aria-labelledby="flags-h">
+  <h2 id="flags-h">2. Review flags</h2>
+  <p class="lead">Each card says "Review suggested", with the numbers and the data rows behind it, most severe first. Accept means "send to a planner for a proper review"; Dismiss means "no action needed". Your choice and note are saved on this computer.</p>
+  <div class="toolbar"><span class="counts" id="counts" role="status"></span></div>
+  <div class="cards" id="cards"><p class="meta">Loading flags...</p></div>
+  <details id="map-box" style="margin-top:18px">
+    <summary>Map of stops and new residential zones (flagged items highlighted)</summary>
+    <div id="map"><p class="meta">Loading map...</p></div>
+  </details>
+</section>
+
+<section id="memo" aria-labelledby="memo-h">
+  <h2 id="memo-h">3. Export the review memo</h2>
+  <p class="lead">A Markdown memo with every flag, its evidence, and your accept / dismiss decisions and notes.</p>
+  <div class="row">
+    <a class="btn" id="memo-link" href="/api/memo" download="review-memo.md">Download review-memo.md</a>
+    <button type="button" class="ghost" id="memo-preview-btn">Preview memo here</button>
+    <span class="counts" id="memo-counts"></span>
+  </div>
+  <pre id="memo-preview" hidden tabindex="0" aria-label="Review memo preview"></pre>
+</section>
+
+</main>
+<script>
+"use strict";
+const EXAMPLES = [
+  {lang: "sq", name: "Albanian", q: "Sa ankesa janë regjistruar gjithsej për linjën 5?"},
+  {lang: "sr-Latn", name: "Serbian (Latin)", q: "Koliko pritužbi ima kategoriju „cleanliness“?"},
+  {lang: "sr-Cyrl", name: "Serbian (Cyrillic)", q: "Колико је укупно притужби евидентирано за линију 8?"},
+  {lang: "en", name: "English", q: "How many complaints have the category 'safety'?"}
+];
+const SEV = {high: 0, medium: 1, low: 2};
+const KIND = {low_punctuality: "low punctuality", long_peak_headway: "long peak headway",
+  complaint_density_line: "complaints on a line", complaint_density_stop: "complaints at a stop", uncovered_zone: "uncovered new zone"};
+
+const METRIC_LABEL = {on_time_share: "on-time share (0 to 1)", direction_checked: "direction id checked", metric_crs: "map projection for distances",
+  nearest_stop_distance_m: "nearest stop (metres)", population_estimate: "population (estimate)", evidence_shown: "rows shown"};
+function h(tag, attrs, ...kids) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v === null || v === undefined || v === false) continue;
+    if (k === "class") el.className = v; else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
+    else el.setAttribute(k, v === true ? "" : v);
+  }
+  for (const kid of kids.flat()) if (kid !== null && kid !== undefined) el.append(kid.nodeType ? kid : document.createTextNode(String(kid)));
+  return el;
+}
+async function api(path, opts) {
+  const r = await fetch(path, opts);
+  if (!r.ok) throw new Error(path + " returned " + r.status);
+  return r;
+}
+function fmt(v) {
+  if (Array.isArray(v)) return v.map(fmt).join(", ");
+  if (v && typeof v === "object") return Object.entries(v).map(([k, x]) => k + " " + fmt(x)).join("; ");
+  return String(v);
+}
+
+/* ---------------------------------------------------------------- health */
+async function refreshHealth() {
+  const el = document.getElementById("health");
+  try {
+    const j = await (await api("/api/health")).json();
+    const eng = j.engine_ready ? "search index ready" : (j.engine_status === "error" ? "search index failed" : "search index building...");
+    el.textContent = eng + " | language model " + (j.model_reachable ? "online" : "OFFLINE (evidence-only answers)") +
+      " | data " + (j.synthetic ? "synthetic" : "NOT marked synthetic");
+  } catch (e) { el.textContent = "Cannot reach the local server."; }
+}
+
+/* ---------------------------------------------------------------- ask */
+function renderExamples() {
+  const box = document.getElementById("examples");
+  for (const ex of EXAMPLES) {
+    box.append(h("button", {type: "button", class: "ghost", lang: ex.lang, title: "Fill the question box with this " + ex.name + " example", onclick: () => {
+      const q = document.getElementById("q"); q.value = ex.q; q.lang = ex.lang; q.focus(); }},
+      h("span", {class: "lang", lang: "en"}, ex.name), ex.q));
+  }
+}
+function renderAnswer(j) {
+  const box = document.getElementById("answer");
+  box.replaceChildren();
+  const offline = j.mode === "evidence-only";
+  const wrap = h("div", {class: "answer" + (offline ? " offline" : "")},
+    h("span", {class: "tag " + (offline ? "offline" : "model")}, offline ? "EVIDENCE ONLY: model offline" : "Answer from the data"),
+    h("div", {class: "text"}, j.answer));
+  if (j.evidence && j.evidence.length) {
+    wrap.append(h("strong", {}, offline ? "Passages found (verify them yourself)" : "Evidence"));
+    wrap.append(h("ul", {class: "evidence"}, j.evidence.map(e => h("li", {},
+      h("span", {class: "src"}, e.source_id), " ", h("span", {class: "loc"}, "[" + e.locator + "]"), " ", e.claim))));
+  }
+  else wrap.append(h("p", {class: "meta"}, "No data rows were cited for this answer, so treat it as unverified."));
+  wrap.append(h("div", {class: "meta"}, "Took " + j.seconds + " s. Route: " + j.route + ". Synthetic data."));
+  box.append(wrap);
+}
+document.getElementById("ask-form").addEventListener("submit", async ev => {
+  ev.preventDefault();
+  const q = document.getElementById("q").value.trim();
+  document.getElementById("answer").replaceChildren();
+  if (!q) { document.getElementById("ask-status").textContent = "Type a question first."; return; }
+  const btn = document.getElementById("ask-btn"), st = document.getElementById("ask-status");
+  btn.disabled = true; st.textContent = "Searching the data... (an answer from the language model can take up to a minute)";
+  try {
+    const r = await api("/api/ask", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({question: q})});
+    renderAnswer(await r.json()); st.textContent = "Done.";
+  } catch (e) { st.textContent = ""; document.getElementById("answer").replaceChildren(h("p", {class: "err"}, "Something went wrong: " + e.message)); }
+  btn.disabled = false; refreshHealth();
+});
+
+/* ---------------------------------------------------------------- flags */
+let FLAGS = [];
+function evidenceItem(e) {
+  const quoted = Object.entries(e.quoted).map(([k, v]) => k + "=" + v).join("; ");
+  const comp = e.computed ? " | computed: " + Object.entries(e.computed).map(([k, v]) => k + "=" + v).join("; ") : "";
+  return h("li", {}, h("span", {class: "src"}, e.source_file), " ", h("span", {class: "loc"}, "[row " + e.row + ", " + e.id + "]"), " " + quoted + comp);
+}
+function renderCard(f) {
+  const stateText = {pending: "Pending: no decision yet", accept: "Accepted: send for review", dismiss: "Dismissed: no action needed"};
+  const note = h("textarea", {id: "note-" + f.id, "aria-label": "Note for " + f.target.name, placeholder: "Optional note, saved with your decision", maxlength: "2000"});
+  note.value = f.note || "";
+  const state = h("span", {class: "state", role: "status", "aria-live": "polite"}, stateText[f.decision]);
+  const card = h("article", {class: "card " + f.severity + " d-" + f.decision});
+  async function decide(decision) {
+    try {
+      await api("/api/flags/" + encodeURIComponent(f.id) + "/decision", {method: "POST", headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({decision, note: note.value})});
+      f.decision = decision; f.note = note.value; render();
+    } catch (e) { state.textContent = "Could not save: " + e.message; state.classList.add("err"); }
+  }
+  const acc = h("button", {type: "button", class: "accept" + (f.decision === "accept" ? "" : " off"), "aria-pressed": f.decision === "accept", onclick: () => decide("accept")}, "Accept");
+  const dis = h("button", {type: "button", class: "dismiss" + (f.decision === "dismiss" ? "" : " off"), "aria-pressed": f.decision === "dismiss", onclick: () => decide("dismiss")}, "Dismiss");
+  const undo = h("button", {type: "button", class: "ghost", onclick: () => decide("pending"), disabled: f.decision === "pending"}, "Undo");
+  note.addEventListener("change", () => { if (f.decision !== "pending") decide(f.decision); });
+  card.append(
+    h("h3", {}, h("span", {class: "tag " + f.severity}, f.severity.toUpperCase()), " " + f.target.name,
+      h("span", {class: "kind"}, "(" + (KIND[f.kind] || f.kind) + ")")),
+    h("p", {class: "summary"}, f.summary.replace(/^Review suggested: /, "")),
+    h("dl", {class: "metrics"}, Object.entries(f.metrics)
+      .map(([k, v]) => h("div", {}, h("dt", {}, METRIC_LABEL[k] || k.replace(/_/g, " ")), h("dd", {}, fmt(v))))),
+    h("details", {}, h("summary", {}, "Evidence (" + f.evidence.length + " data rows)"), h("ul", {class: "evidence"}, f.evidence.map(evidenceItem))),
+    h("div", {class: "decide"},
+      h("label", {class: "field", for: "note-" + f.id}, "Planner note"), note,
+      h("div", {class: "btns"}, acc, dis, undo, state)));
+  // Put the required wording first, visibly.
+  card.querySelector(".summary").prepend(h("span", {class: "review"}, "Review suggested: "));
+  return card;
+}
+function render() {
+  const cards = document.getElementById("cards");
+  cards.replaceChildren(...FLAGS.map(renderCard));
+  const c = {accept: 0, dismiss: 0, pending: 0};
+  FLAGS.forEach(f => c[f.decision]++);
+  const t = FLAGS.length + " flags: " + c.accept + " accepted, " + c.dismiss + " dismissed, " + c.pending + " pending.";
+  document.getElementById("counts").textContent = t;
+  document.getElementById("memo-counts").textContent = t;
+  const pre = document.getElementById("memo-preview");   // a decision changes the memo: close a stale preview
+  if (pre && !pre.hidden) { pre.hidden = true; document.getElementById("memo-preview-btn").textContent = "Preview memo here"; }
+}
+async function loadFlags() {
+  try {
+    const j = await (await api("/api/flags")).json();
+    FLAGS = j.flags.sort((a, b) => SEV[a.severity] - SEV[b.severity]);
+    if (!FLAGS.length) { document.getElementById("cards").replaceChildren(h("p", {class: "meta"}, "No flags: no route, stop or zone crosses a review threshold in this data.")); }
+    else render();
+    loadMap();
+  } catch (e) { document.getElementById("cards").replaceChildren(h("p", {class: "err"}, "Could not load flags: " + e.message)); }
+}
+
+/* ---------------------------------------------------------------- map (inline SVG, no libraries) */
+async function loadMap() {
+  const box = document.getElementById("map");
+  try {
+    const m = await (await api("/api/map")).json();
+    const W = 900, H = 560, pad = 30;
+    const pts = m.stops.map(s => [s.lon, s.lat]).concat(m.zones.flatMap(z => z.ring));
+    const lons = pts.map(p => p[0]), lats = pts.map(p => p[1]);
+    const lon0 = Math.min(...lons), lon1 = Math.max(...lons), lat0 = Math.min(...lats), lat1 = Math.max(...lats);
+    const k = Math.cos(((lat0 + lat1) / 2) * Math.PI / 180);
+    const sx = (W - 2 * pad) / ((lon1 - lon0) * k), sy = (H - 2 * pad) / (lat1 - lat0), s = Math.min(sx, sy);
+    const X = lon => pad + (lon - lon0) * k * s, Y = lat => H - pad - (lat - lat0) * s;
+    const ns = "http://www.w3.org/2000/svg";
+    const el = (n, a, ...kids) => { const e = document.createElementNS(ns, n); for (const [x, y] of Object.entries(a)) e.setAttribute(x, y); kids.forEach(c => e.append(c)); return e; };
+    const svg = el("svg", {viewBox: `0 0 ${W} ${H}`, class: "map", role: "img", "aria-label": "Map of bus stops and new residential zones; flagged ones are highlighted"});
+    for (const z of m.zones) {
+      const path = z.ring.map((p, i) => (i ? "L" : "M") + X(p[0]).toFixed(1) + " " + Y(p[1]).toFixed(1)).join(" ") + " Z";
+      svg.append(el("path", {d: path, fill: z.flagged ? "#ffd84d" : "#cfe6cf", "fill-opacity": ".75", stroke: z.flagged ? "#8a4b00" : "#5c7f5c", "stroke-width": z.flagged ? 3 : 1.5},
+        el("title", {}, document.createTextNode(z.name + " (" + z.id + ", about " + z.population + " residents)" + (z.flagged ? ": review suggested" : "")))));
+      if (z.flagged) {
+        const cx = z.ring.reduce((a, p) => a + p[0], 0) / z.ring.length, cy = z.ring.reduce((a, p) => a + p[1], 0) / z.ring.length;
+        svg.append(el("circle", {cx: X(cx), cy: Y(cy), r: 16, fill: "none", stroke: "#8a4b00", "stroke-width": 2.5, "stroke-dasharray": "5 3"}));
+        const t = el("text", {x: X(cx), y: Y(cy) + 32, "text-anchor": "middle", "font-size": 15, "font-weight": 700, fill: "#3b2300"}); t.textContent = z.name; svg.append(t);
+      }
+    }
+    for (const st of m.stops) {
+      svg.append(el("circle", {cx: X(st.lon), cy: Y(st.lat), r: st.flagged ? 9 : 4.5, fill: st.flagged ? "#a4160f" : "#0b4f8a", stroke: "#fff", "stroke-width": 1.5},
+        el("title", {}, document.createTextNode(st.name + " (" + st.id + ")" + (st.flagged ? ": review suggested" : "")))));
+      if (st.flagged) { const t = el("text", {x: X(st.lon) + 12, y: Y(st.lat) + 5, "font-size": 15, "font-weight": 700, fill: "#5a0d09"}); t.textContent = st.name; svg.append(t); }
+    }
+    box.replaceChildren(svg, h("div", {class: "legend"},
+      h("span", {}, "Blue dot: stop"), h("span", {}, "Red dot: stop with a flag"),
+      h("span", {}, "Green area: new zone"), h("span", {}, "Yellow area in a dashed ring: new zone with no stop within 400 m (the ring only makes the small zone easy to see)"),
+      h("span", {}, "Synthetic data. Hover a shape for its name.")));
+  } catch (e) { box.replaceChildren(h("p", {class: "err"}, "Map unavailable: " + e.message)); }
+}
+
+document.getElementById("memo-preview-btn").addEventListener("click", async () => {
+  const pre = document.getElementById("memo-preview"), btn = document.getElementById("memo-preview-btn");
+  if (!pre.hidden) { pre.hidden = true; btn.textContent = "Preview memo here"; return; }
+  pre.textContent = "Loading memo..."; pre.hidden = false;
+  try { pre.textContent = await (await api("/api/memo")).text(); btn.textContent = "Hide preview"; }
+  catch (e) { pre.textContent = "Could not load the memo: " + e.message; }
+});
+
+renderExamples(); loadFlags(); refreshHealth(); setInterval(refreshHealth, 15000);
+</script>
+</body>
+</html>

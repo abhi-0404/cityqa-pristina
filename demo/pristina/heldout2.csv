@@ -1,0 +1,31 @@
+id,lang,question,expected_answer,answer_type,source_files
+PX01,en,How many trips were observed in total on line 4 in the weeks starting in October 2026?,1197,number,punctuality.csv
+PX02,sr-Cyrl,Колико је растојање у метрима између станица 'Sheshi Nëna Terezë' и 'Stacioni i Autobusëve'?,1205,number,stops.txt
+PX03,en,"What is the scheduled running time in minutes of trip L7_0_0545, from departure at its first stop to arrival at its last stop?",26.1,number,stop_times.txt
+PX04,sr-Latn,"Koliko je ukupno vozila prebrojano na raskrsnici J5 (Kalabria - Bregu i Diellit) dana 17. novembra 2026. u časovima 7, 8 i 9?",1886,number,traffic_counts.csv
+PX05,sq,Sa aksidente janë regjistruar te kryqëzimi Sheshi Nëna Terezë gjatë tetorit 2026?,The provided sources do not contain enough information to answer this question.,insufficient,traffic_counts.csv
+PX06,sq,Cili stacion ka marrë më shumë ankesa gjithsej (sipas stop_id te ankesat)?,Sheshi Nëna Terezë,text,complaints.csv;stops.txt
+PX07,sq,Sa automjete janë numëruar gjithsej në kryqëzimin J2 (Rrethi i Veternikut) më 20 nëntor 2026?,7387,number,traffic_counts.csv
+PX08,sr-Latn,"Koja stanica je najbliža stanici QKUK Spitali (Klinički centar), ne računajući nju samu?",Aktash,text,stops.txt
+PX09,sq,Sa ankesa me kategorinë 'frequency' janë regjistruar në tetor 2026?,7,number,complaints.csv
+PX10,sq,Cilat zona të reja banimi nuk kanë asnjë stacion brenda 600 metrash nga kufiri i tyre?,Veternik Jug; Hajvalia Lindje,list,new_zones.geojson;stops.txt
+PX11,en,Which complaint categories have more than 20 complaints?,delay; overcrowding; frequency,list,complaints.csv
+PX12,sr-Cyrl,Колико путника дневно превезе линија 3?,The provided sources do not contain enough information to answer this question.,insufficient,routes.txt
+PX13,en,"At junction J4 (Hajvalia entrance), which hour of the day has the highest total vehicle count summed over all days?",8,number,traffic_counts.csv
+PX14,en,"What is the mean average speed in km/h at junction J4 (Hajvalia entrance) during hours 7 and 8, over all 14 days?",16.8,number,traffic_counts.csv
+PX15,en,What percentage of all complaints are written in Albanian?,64.9,number,complaints.csv
+PX16,sq,"Sa është përqindja mesatare e udhëtimeve në kohë për linjën 3, mesatarja e 12 javëve në të dhënat e saktësisë?",83.8,number,punctuality.csv
+PX17,en,Which line number has the fewest complaints in total?,6,number,complaints.csv
+PX18,sr-Latn,Koliko je žalbi na srpskom jeziku (latinicom i ćirilicom zajedno) zabeleženo za liniju 7?,8,number,complaints.csv
+PX19,sq,Sa kushton bileta mujore për autobusët e Prishtinës?,The provided sources do not contain enough information to answer this question.,insufficient,routes.txt
+PX20,en,What was the mean delay in minutes on line 2 in the week starting 2026-11-02?,5.6,number,punctuality.csv
+PX21,sq,Sa ankesa janë regjistruar me kategorinë 'cleanliness' (pastërtia)?,7,number,complaints.csv
+PX22,sq,Sa stacione të tjera ndodhen brenda 900 metrash nga stacioni Sheshi Nëna Terezë?,3,number,stops.txt
+PX23,en,Which junction has the highest total vehicle count over the 14 days of data?,Bill Clinton,text,traffic_counts.csv
+PX24,sr-Latn,Koliko autobusa ima u voznom parku na liniji 6?,The provided sources do not contain enough information to answer this question.,insufficient,routes.txt
+PX25,sr-Cyrl,Колики је укупан процењени број становника нових стамбених зона које имају станицу на мање од 700 метара од границе зоне?,10200,number,new_zones.geojson;stops.txt
+PX26,sr-Cyrl,Колико је притужби у категорији 'overcrowding' евидентирано за линију 2?,4,number,complaints.csv
+PX27,sr-Cyrl,"Колики је удео притужби у категорији 'delay' у односу на све притужбе, у процентима?",23.4,number,complaints.csv
+PX28,en,What was the average on-time share of line 4 in June 2025?,The provided sources do not contain enough information to answer this question.,insufficient,punctuality.csv
+PX29,sr-Latn,"Koliki je najniži nedeljni udeo vožnji na vreme na liniji 7, u procentima?",68.7,number,punctuality.csv
+PX30,sq,Sa udhëtime të linjës 4 në drejtimin 0 fillojnë midis orës 07:00 dhe 09:00?,5,number,trips.txt;stop_times.txt

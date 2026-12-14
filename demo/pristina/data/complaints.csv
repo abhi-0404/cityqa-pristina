@@ -1,0 +1,112 @@
+complaint_id,date,line_id,stop_id,category,language,text,synthetic
+C0001,2026-09-01,L2,S026,overcrowding,en,"The bus on line 2 is packed at rush hour, I cannot board at Prishtina e Re.",true
+C0002,2026-09-02,L6,,driver_behaviour,sq,Shoferi i linjës 6 nuk ndaloi edhe pse bëra shenjë.,true
+C0003,2026-09-03,L4,S012,frequency,sq,"Linja 4 kalon shumë rrallë, presim mbi 28 minuta te stacioni Mati 1.",true
+C0004,2026-09-03,L7,S001,cleanliness,sr-Cyrl,"Аутобус линије 7 је прљав унутра, видео сам га на станици Трг Мајке Терезије.",true
+C0005,2026-09-05,L3,S019,safety,sq,"Stacioni Dragodan Veri nuk ka ndriçim në mbrëmje, ndihem e pasigurt.",true
+C0006,2026-09-06,L3,S020,cleanliness,en,"The bus on line 3 is dirty inside, I saw it at Lakrishta.",true
+C0007,2026-09-06,L4,S015,frequency,sq,"Linja 4 kalon shumë rrallë, presim mbi 34 minuta te stacioni Gërmia.",true
+C0008,2026-09-07,L3,,delay,sq,"Autobusi i linjës 3 vonohet çdo ditë, sot prita 12 minuta.",true
+C0009,2026-09-12,L2,,delay,sr-Cyrl,"Аутобус линије 2 касни сваког дана, данас сам чекао 28 минута.",true
+C0010,2026-09-12,L8,S026,delay,sr-Cyrl,"Аутобус линије 8 касни сваког дана, данас сам чекао 16 минута на станици Приштина е Ре.",true
+C0011,2026-09-14,L6,S001,driver_behaviour,sq,Shoferi i linjës 6 nuk ndaloi te stacioni Sheshi Nëna Terezë edhe pse bëra shenjë.,true
+C0012,2026-09-18,L4,S014,frequency,en,"Line 4 runs far too rarely, we wait more than 35 minutes at Matiçan.",true
+C0013,2026-09-19,L5,S001,overcrowding,sq,"Autobusi i linjës 5 është plot në orët e pikut, nuk hyj dot te stacioni Sheshi Nëna Terezë.",true
+C0014,2026-09-19,L6,S023,delay,sq,"Autobusi i linjës 6 vonohet çdo ditë, sot prita 27 minuta te stacioni Fushë Kosovë Stacioni.",true
+C0015,2026-09-20,L1,,delay,sq,"Autobusi i linjës 1 vonohet çdo ditë, sot prita 22 minuta.",true
+C0016,2026-09-21,L3,,driver_behaviour,en,The driver on line 3 did not stop although I waved.,true
+C0017,2026-09-21,L5,S016,delay,sr-Latn,"Autobus linije 5 kasni svakog dana, danas sam čekao 15 minuta na stanici Hajvalia Qendra.",true
+C0018,2026-09-25,L2,S027,delay,sq,"Autobusi i linjës 2 vonohet çdo ditë, sot prita 25 minuta te stacioni Sunny Hill.",true
+C0019,2026-09-25,L6,S022,driver_behaviour,en,The driver on line 6 did not stop at Veternik Lindje although I waved.,true
+C0020,2026-09-28,L1,S007,driver_behaviour,sq,Shoferi i linjës 1 nuk ndaloi te stacioni Arbëria edhe pse bëra shenjë.,true
+C0021,2026-09-28,L2,S027,overcrowding,sq,"Autobusi i linjës 2 është plot në orët e pikut, nuk hyj dot te stacioni Sunny Hill.",true
+C0022,2026-09-28,L5,S008,delay,sq,"Autobusi i linjës 5 vonohet çdo ditë, sot prita 31 minuta te stacioni Kalabria.",true
+C0023,2026-09-29,,S014,coverage_gap,sq,"Lagjja jonë e re nuk ka linjë autobusi, stacioni më i afërt Matiçan është shumë larg.",true
+C0024,2026-09-29,L1,S006,stop_condition,sq,Strehimorja te stacioni Dardania 2 është e thyer dhe nuk ka stol.,true
+C0025,2026-09-29,L7,S027,delay,sq,"Autobusi i linjës 7 vonohet çdo ditë, sot prita 30 minuta te stacioni Sunny Hill.",true
+C0026,2026-09-30,L1,S031,driver_behaviour,sq,Shoferi i linjës 1 nuk ndaloi te stacioni Tregu i Gjelbër edhe pse bëra shenjë.,true
+C0027,2026-09-30,L2,S026,delay,sq,"Autobusi i linjës 2 vonohet çdo ditë, sot prita 29 minuta te stacioni Prishtina e Re.",true
+C0028,2026-09-30,L8,S001,driver_behaviour,sq,Shoferi i linjës 8 nuk ndaloi te stacioni Sheshi Nëna Terezë edhe pse bëra shenjë.,true
+C0029,2026-10-02,L4,S015,frequency,sq,"Linja 4 kalon shumë rrallë, presim mbi 31 minuta te stacioni Gërmia.",true
+C0030,2026-10-04,L3,S021,frequency,sq,"Linja 3 kalon shumë rrallë, presim mbi 29 minuta te stacioni Veternik Qendra.",true
+C0031,2026-10-04,L8,S001,delay,sr-Latn,"Autobus linije 8 kasni svakog dana, danas sam čekao 25 minuta na stanici Trg Majke Terezije.",true
+C0032,2026-10-07,L7,S025,overcrowding,sq,"Autobusi i linjës 7 është plot në orët e pikut, nuk hyj dot te stacioni Aktash.",true
+C0033,2026-10-07,L7,S027,delay,en,"Line 7 is late every day, I waited 29 minutes at Sunny Hill today.",true
+C0034,2026-10-08,L4,S001,frequency,sq,"Linja 4 kalon shumë rrallë, presim mbi 31 minuta te stacioni Sheshi Nëna Terezë.",true
+C0035,2026-10-08,L7,S027,frequency,sr-Cyrl,"Линија 7 долази веома ретко, чекамо више од 34 минута на станици Суннy Хилл.",true
+C0036,2026-10-09,L8,S029,overcrowding,en,"The bus on line 8 is packed at rush hour, I cannot board at Graçanica.",true
+C0037,2026-10-10,L1,S008,cleanliness,sq,"Autobusi i linjës 1 është i papastër brenda, e pashë te stacioni Kalabria.",true
+C0038,2026-10-11,L5,S008,overcrowding,en,"The bus on line 5 is packed at rush hour, I cannot board at Kalabria.",true
+C0039,2026-10-11,L5,S015,frequency,sq,"Linja 5 kalon shumë rrallë, presim mbi 26 minuta te stacioni Gërmia.",true
+C0040,2026-10-12,L2,S027,delay,sq,"Autobusi i linjës 2 vonohet çdo ditë, sot prita 34 minuta te stacioni Sunny Hill.",true
+C0041,2026-10-13,L4,S013,frequency,sq,"Linja 4 kalon shumë rrallë, presim mbi 28 minuta te stacioni Mati 2.",true
+C0042,2026-10-16,L1,,overcrowding,en,"The bus on line 1 is packed at rush hour, I often cannot board.",true
+C0043,2026-10-16,L1,S006,stop_condition,sq,Strehimorja te stacioni Dardania 2 është e thyer dhe nuk ka stol.,true
+C0044,2026-10-16,L7,S028,stop_condition,sr-Latn,Nadstrešnica na stanici Čaglavica je polomljena i nema klupe.,true
+C0045,2026-10-16,L8,S026,frequency,sr-Cyrl,"Линија 8 долази веома ретко, чекамо више од 33 минута на станици Приштина е Ре.",true
+C0046,2026-10-20,L2,S001,delay,sq,"Autobusi i linjës 2 vonohet çdo ditë, sot prita 12 minuta te stacioni Sheshi Nëna Terezë.",true
+C0047,2026-10-20,L5,S015,overcrowding,sq,"Autobusi i linjës 5 është plot në orët e pikut, nuk hyj dot te stacioni Gërmia.",true
+C0048,2026-10-24,L2,S025,delay,en,"Line 2 is late every day, I waited 28 minutes at Aktash today.",true
+C0049,2026-10-26,L6,S002,driver_behaviour,sq,Shoferi i linjës 6 nuk ndaloi te stacioni Stacioni i Autobusëve edhe pse bëra shenjë.,true
+C0050,2026-10-26,L7,S001,stop_condition,sr-Cyrl,Надстрешница на станици Трг Мајке Терезије је поломљена и нема клупе.,true
+C0051,2026-10-28,L1,S006,overcrowding,sq,"Autobusi i linjës 1 është plot në orët e pikut, nuk hyj dot te stacioni Dardania 2.",true
+C0052,2026-10-28,L3,S002,stop_condition,sq,Strehimorja te stacioni Stacioni i Autobusëve është e thyer dhe nuk ka stol.,true
+C0053,2026-10-29,L3,S020,overcrowding,en,"The bus on line 3 is packed at rush hour, I cannot board at Lakrishta.",true
+C0054,2026-10-31,L2,S001,delay,sq,"Autobusi i linjës 2 vonohet çdo ditë, sot prita 16 minuta te stacioni Sheshi Nëna Terezë.",true
+C0055,2026-11-01,L5,S001,delay,sq,"Autobusi i linjës 5 vonohet çdo ditë, sot prita 20 minuta te stacioni Sheshi Nëna Terezë.",true
+C0056,2026-11-01,L5,S001,overcrowding,sq,"Autobusi i linjës 5 është plot në orët e pikut, nuk hyj dot te stacioni Sheshi Nëna Terezë.",true
+C0057,2026-11-01,L5,S015,frequency,sq,"Linja 5 kalon shumë rrallë, presim mbi 30 minuta te stacioni Gërmia.",true
+C0058,2026-11-01,L8,S029,stop_condition,sr-Latn,Nadstrešnica na stanici Gračanica je polomljena i nema klupe.,true
+C0059,2026-11-02,L3,S019,stop_condition,sq,Strehimorja te stacioni Dragodan Veri është e thyer dhe nuk ka stol.,true
+C0060,2026-11-02,L5,S008,delay,sq,"Autobusi i linjës 5 vonohet çdo ditë, sot prita 19 minuta te stacioni Kalabria.",true
+C0061,2026-11-02,L5,S015,overcrowding,sq,"Autobusi i linjës 5 është plot në orët e pikut, nuk hyj dot te stacioni Gërmia.",true
+C0062,2026-11-04,L5,S017,frequency,sq,"Linja 5 kalon shumë rrallë, presim mbi 31 minuta te stacioni Hajvalia Shkolla.",true
+C0063,2026-11-04,L7,S028,cleanliness,sq,"Autobusi i linjës 7 është i papastër brenda, e pashë te stacioni Çagllavica.",true
+C0064,2026-11-05,L2,S003,delay,sq,"Autobusi i linjës 2 vonohet çdo ditë, sot prita 18 minuta te stacioni QKUK Spitali.",true
+C0065,2026-11-07,L6,,driver_behaviour,sr-Latn,Vozač linije 6 nije stao iako sam mahnuo.,true
+C0066,2026-11-08,L1,S031,stop_condition,sq,Strehimorja te stacioni Tregu i Gjelbër është e thyer dhe nuk ka stol.,true
+C0067,2026-11-08,L2,S027,overcrowding,sq,"Autobusi i linjës 2 është plot në orët e pikut, nuk hyj dot te stacioni Sunny Hill.",true
+C0068,2026-11-08,L5,S016,overcrowding,sq,"Autobusi i linjës 5 është plot në orët e pikut, nuk hyj dot te stacioni Hajvalia Qendra.",true
+C0069,2026-11-09,L5,S017,frequency,sq,"Linja 5 kalon shumë rrallë, presim mbi 31 minuta te stacioni Hajvalia Shkolla.",true
+C0070,2026-11-09,L7,S025,driver_behaviour,sr-Latn,Vozač linije 7 nije stao na stanici Aktaš iako sam mahnuo.,true
+C0071,2026-11-11,L3,S022,overcrowding,sq,"Autobusi i linjës 3 është plot në orët e pikut, nuk hyj dot te stacioni Veternik Lindje.",true
+C0072,2026-11-11,L5,S008,overcrowding,sq,"Autobusi i linjës 5 është plot në orët e pikut, nuk hyj dot te stacioni Kalabria.",true
+C0073,2026-11-11,L5,S016,frequency,sq,"Linja 5 kalon shumë rrallë, presim mbi 33 minuta te stacioni Hajvalia Qendra.",true
+C0074,2026-11-12,L3,S019,stop_condition,sr-Cyrl,Надстрешница на станици Драгодан Вери је поломљена и нема клупе.,true
+C0075,2026-11-12,L5,S017,overcrowding,sq,"Autobusi i linjës 5 është plot në orët e pikut, nuk hyj dot te stacioni Hajvalia Shkolla.",true
+C0076,2026-11-12,L7,,frequency,en,"Line 7 runs far too rarely, we wait more than 37 minutes.",true
+C0077,2026-11-12,L7,S027,driver_behaviour,sr-Latn,Vozač linije 7 nije stao na stanici Sunny Hill iako sam mahnuo.,true
+C0078,2026-11-12,L8,S029,cleanliness,sr-Latn,"Autobus linije 8 je prljav unutra, video sam ga na stanici Gračanica.",true
+C0079,2026-11-13,L2,S025,delay,sq,"Autobusi i linjës 2 vonohet çdo ditë, sot prita 13 minuta te stacioni Aktash.",true
+C0080,2026-11-13,L2,S026,delay,sq,"Autobusi i linjës 2 vonohet çdo ditë, sot prita 13 minuta te stacioni Prishtina e Re.",true
+C0081,2026-11-13,L5,S001,overcrowding,en,"The bus on line 5 is packed at rush hour, I cannot board at Sheshi Nëna Terezë.",true
+C0082,2026-11-13,L5,S016,delay,sq,"Autobusi i linjës 5 vonohet çdo ditë, sot prita 15 minuta te stacioni Hajvalia Qendra.",true
+C0083,2026-11-14,L1,S005,frequency,sq,"Linja 1 kalon shumë rrallë, presim mbi 33 minuta te stacioni Dardania 1.",true
+C0084,2026-11-15,,S022,coverage_gap,sr-Cyrl,"Наше ново насеље нема аутобуску линију, најближа станица Ветерник Линдје је предалеко.",true
+C0085,2026-11-15,L5,S015,overcrowding,sq,"Autobusi i linjës 5 është plot në orët e pikut, nuk hyj dot te stacioni Gërmia.",true
+C0086,2026-11-15,L7,S028,cleanliness,sr-Cyrl,"Аутобус линије 7 је прљав унутра, видео сам га на станици Чаглавица.",true
+C0087,2026-11-16,L3,S019,stop_condition,sq,Strehimorja te stacioni Dragodan Veri është e thyer dhe nuk ka stol.,true
+C0088,2026-11-16,L4,S013,frequency,sq,"Linja 4 kalon shumë rrallë, presim mbi 32 minuta te stacioni Mati 2.",true
+C0089,2026-11-16,L5,S001,frequency,en,"Line 5 runs far too rarely, we wait more than 33 minutes at Sheshi Nëna Terezë.",true
+C0090,2026-11-16,L8,S026,overcrowding,sq,"Autobusi i linjës 8 është plot në orët e pikut, nuk hyj dot te stacioni Prishtina e Re.",true
+C0091,2026-11-17,L1,S031,driver_behaviour,sq,Shoferi i linjës 1 nuk ndaloi te stacioni Tregu i Gjelbër edhe pse bëra shenjë.,true
+C0092,2026-11-17,L3,S019,driver_behaviour,sq,Shoferi i linjës 3 nuk ndaloi te stacioni Dragodan Veri edhe pse bëra shenjë.,true
+C0093,2026-11-17,L3,S019,safety,sr-Cyrl,"Станица Драгодан Вери нема осветљење увече, осећам се несигурно.",true
+C0094,2026-11-17,L4,S013,overcrowding,sq,"Autobusi i linjës 4 është plot në orët e pikut, nuk hyj dot te stacioni Mati 2.",true
+C0095,2026-11-18,L4,S014,frequency,sq,"Linja 4 kalon shumë rrallë, presim mbi 34 minuta te stacioni Matiçan.",true
+C0096,2026-11-20,L3,S019,safety,sr-Cyrl,"Станица Драгодан Вери нема осветљење увече, осећам се несигурно.",true
+C0097,2026-11-21,L6,,delay,sq,"Autobusi i linjës 6 vonohet çdo ditë, sot prita 19 minuta.",true
+C0098,2026-11-22,L3,S021,frequency,sq,"Linja 3 kalon shumë rrallë, presim mbi 39 minuta te stacioni Veternik Qendra.",true
+C0099,2026-11-22,L6,S022,stop_condition,sq,Strehimorja te stacioni Veternik Lindje është e thyer dhe nuk ka stol.,true
+C0100,2026-11-23,L3,S019,safety,sr-Cyrl,"Станица Драгодан Вери нема осветљење увече, осећам се несигурно.",true
+C0101,2026-11-23,L4,,frequency,sq,"Linja 4 kalon shumë rrallë, presim mbi 35 minuta.",true
+C0102,2026-11-23,L5,S008,overcrowding,sq,"Autobusi i linjës 5 është plot në orët e pikut, nuk hyj dot te stacioni Kalabria.",true
+C0103,2026-11-24,,S016,coverage_gap,en,"Our new neighbourhood has no bus line, the nearest stop Hajvalia Qendra is too far.",true
+C0104,2026-11-25,L2,S030,delay,sr-Cyrl,"Аутобус линије 2 касни сваког дана, данас сам чекао 30 минута на станици Технички факултет.",true
+C0105,2026-11-26,L2,S004,delay,sq,"Autobusi i linjës 2 vonohet çdo ditë, sot prita 32 minuta te stacioni Universiteti.",true
+C0106,2026-11-28,L1,S005,stop_condition,sq,Strehimorja te stacioni Dardania 1 është e thyer dhe nuk ka stol.,true
+C0107,2026-11-28,L8,,cleanliness,sr-Latn,Autobus linije 8 je prljav unutra.,true
+C0108,2026-11-29,L2,,overcrowding,sq,"Autobusi i linjës 2 është plot në orët e pikut, shpesh nuk hyj dot.",true
+C0109,2026-11-29,L4,S014,frequency,sq,"Linja 4 kalon shumë rrallë, presim mbi 38 minuta te stacioni Matiçan.",true
+C0110,2026-11-29,L7,,delay,sr-Latn,"Autobus linije 7 kasni svakog dana, danas sam čekao 17 minuta.",true
+C0111,2026-11-30,L3,S019,safety,en,"Dragodan Veri has no lighting in the evening, I feel unsafe.",true

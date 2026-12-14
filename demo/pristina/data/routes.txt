@@ -1,0 +1,9 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,synthetic
+L1,SYN-TU,1,Stacioni i Autobusëve - Bregu i Diellit,3,true
+L2,SYN-TU,2,Sheshi Nëna Terezë - Ulpiana Lindje,3,true
+L3,SYN-TU,3,Stacioni i Autobusëve - Veternik Qendra,3,true
+L4,SYN-TU,4,Sheshi Nëna Terezë - Gërmia,3,true
+L5,SYN-TU,5,Sheshi Nëna Terezë - Hajvalia Qendra,3,true
+L6,SYN-TU,6,Fushë Kosovë Stacioni - Sheshi Nëna Terezë,3,true
+L7,SYN-TU,7,Sheshi Nëna Terezë - Çagllavica,3,true
+L8,SYN-TU,8,Sheshi Nëna Terezë - Graçanica,3,true

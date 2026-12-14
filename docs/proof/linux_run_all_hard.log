@@ -1,0 +1,24 @@
+Linux <host> 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
+cd6932a Ingest robustness from the stress test: encodings (UTF-16/32 BOM, mostly-UTF-8 kept as UTF-8), dotted thousands only with a locale signal, year header rows only when the years rise, zip members skipped one by one but a broken destination fails loudly, question file dedup and delimiter sniffing, dates in table queries
+Sun Dec 13 10:46:39 UTC 2026
+model: Qwen3.5-2B-Q4_K_M.gguf: 1.943B parameters (architecture=qwen35, name=Qwen3.5 2B, size_label=2B, license=apache-2.0)
+WARNING: no layers offloaded to GPU (CPU build or no CUDA device); the run will be slow
+layout: id line: '## {qid}'; answer: text directly after id line; evidence heading: '### Evidence'
+ocr: tesseract (eng+sqi+ukr+mkd+srp+rus)
+extracting SourceMaterials.json -> data/work/sources
+~/cityqa-rerun/.venv/lib/python3.12/site-packages/pypdfium2/_helpers/textpage.py:80: UserWarning: get_text_range() call with default params will be implicitly redirected to get_text_bounded()
+  warnings.warn("get_text_range() call with default params will be implicitly redirected to get_text_bounded()")
+155 chunks from 9 sources in 3s
+dense index: 14 prose chunks in 4s
+[10/30] 327s
+[20/30] 557s
+[30/30] 1168s
+routes: table=16, text=10, compose=2, table!ReadTimeout>text=1, table>text=1
+fallbacks: 0, abstentions: 3 (10.0%), errors isolated: 0
+budget per question: calls max 3 mean 1.3 (limit 15), generated tokens max 663 mean 128 (limit 12000)
+wrote submissions/hard_linux.md: 30 answers; VALID
+
+real	21m20.681s
+user	2m40.895s
+sys	0m18.195s
+EXIT=0

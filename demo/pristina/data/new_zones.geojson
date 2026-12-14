@@ -1,0 +1,260 @@
+{
+  "type": "FeatureCollection",
+  "name": "new_zones",
+  "synthetic": true,
+  "comment": "SYNTHETIC data for the Route Evidence Assistant demo; not real Pristina zones.",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z1",
+        "name": "Veternik Jug",
+        "population_estimate": 4200,
+        "status": "new residential zone",
+        "built_since": 2023,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.123637,
+              42.642785
+            ],
+            [
+              21.126442,
+              42.642692
+            ],
+            [
+              21.126567,
+              42.644313
+            ],
+            [
+              21.124738,
+              42.644585
+            ],
+            [
+              21.123517,
+              42.644136
+            ],
+            [
+              21.123637,
+              42.642785
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z2",
+        "name": "Hajvalia Lindje",
+        "population_estimate": 1800,
+        "status": "new residential zone",
+        "built_since": 2023,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.21764,
+              42.683672
+            ],
+            [
+              21.220447,
+              42.683576
+            ],
+            [
+              21.220575,
+              42.685197
+            ],
+            [
+              21.218745,
+              42.685471
+            ],
+            [
+              21.217523,
+              42.685023
+            ],
+            [
+              21.21764,
+              42.683672
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z3",
+        "name": "Matiçan Veri",
+        "population_estimate": 900,
+        "status": "new residential zone",
+        "built_since": 2023,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.191674,
+              42.656045
+            ],
+            [
+              21.194479,
+              42.655951
+            ],
+            [
+              21.194606,
+              42.657571
+            ],
+            [
+              21.192777,
+              42.657845
+            ],
+            [
+              21.191556,
+              42.657396
+            ],
+            [
+              21.191674,
+              42.656045
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z4",
+        "name": "Kalabria e Re",
+        "population_estimate": 2600,
+        "status": "new residential zone",
+        "built_since": 2023,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.170706,
+              42.672687
+            ],
+            [
+              21.173513,
+              42.672593
+            ],
+            [
+              21.17364,
+              42.674214
+            ],
+            [
+              21.17181,
+              42.674486
+            ],
+            [
+              21.170588,
+              42.674038
+            ],
+            [
+              21.170706,
+              42.672687
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z5",
+        "name": "Dardania e Re",
+        "population_estimate": 5200,
+        "status": "new residential zone",
+        "built_since": 2023,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.153159,
+              42.669542
+            ],
+            [
+              21.155966,
+              42.669448
+            ],
+            [
+              21.156092,
+              42.671069
+            ],
+            [
+              21.154262,
+              42.671342
+            ],
+            [
+              21.15304,
+              42.670893
+            ],
+            [
+              21.153159,
+              42.669542
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z6",
+        "name": "Mati 3",
+        "population_estimate": 1500,
+        "status": "new residential zone",
+        "built_since": 2023,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.187512,
+              42.663182
+            ],
+            [
+              21.190319,
+              42.663088
+            ],
+            [
+              21.190446,
+              42.664708
+            ],
+            [
+              21.188616,
+              42.664982
+            ],
+            [
+              21.187394,
+              42.664533
+            ],
+            [
+              21.187512,
+              42.663182
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

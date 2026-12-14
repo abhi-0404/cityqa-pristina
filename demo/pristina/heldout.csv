@@ -1,0 +1,31 @@
+id,lang,question,expected_answer,answer_type,source_files
+PH01,sq,"Sa nisje ditore ka linja 3 nga Stacioni i Autobusëve drejt Veternik Qendrës, në një ditë pune?",58,number,trips.txt
+PH02,sq,Cila linjë ka respektuar orarin më keq gjatë 12 javëve të monitoruara? Më thuaj emrin e plotë të linjës.,Ulpiana Lindje,text,punctuality.csv;routes.txt
+PH03,sq,Sa është popullsia e përgjithshme e vlerësuar e gjashtë zonave të reja banimi?,16200,number,new_zones.geojson
+PH04,sq,Sa nga ankesat për linjën 7 janë shkruar në serbisht?,8,number,complaints.csv
+PH05,sq,"Në cilën orë të ditës lëviz më ngadalë trafiku, mesatarisht gjatë dy javëve, te Hyrja e Hajvalisë?",8,number,traffic_counts.csv
+PH06,sq,Radhitni stacionet ku ndalon linja 6.,Fushë Kosovë Stacioni;Fushë Kosovë Qendra;Veternik Qendra;Veternik Lindje;Stacioni i Autobusëve;Sheshi Nëna Terezë,list,trips.txt;stop_times.txt;stops.txt
+PH07,sq,Sa ankesa për pastërtinë janë regjistruar gjatë nëntorit 2026?,4,number,complaints.csv
+PH08,sq,Sa automjete gjithsej kaluan nëpër Rrethin e Veternikut më 20 nëntor 2026?,7387,number,traffic_counts.csv
+PH09,sq,Sa kushton bileta e vetme në autobusët e qytetit?,insufficient information,insufficient,
+PH10,sq,Sa nga zonat e reja të banimit e kanë stacionin më të afërt më larg se 500 metra?,3,number,new_zones.geojson;stops.txt
+PH11,sr-Latn,Koliko polazaka dnevno ima linija 7 ka Čaglavici radnim danom?,46,number,trips.txt
+PH12,sr-Latn,Koliki je prosečan procenat vožnji na vreme za liniju 6 u 12 nedelja praćenja? Odgovor daj u procentima.,77.8,number,punctuality.csv
+PH13,sr-Latn,Navedi sve vrste pritužbi koje su građani podneli za liniju 8.,cleanliness;delay;driver_behaviour;frequency;overcrowding;stop_condition,list,complaints.csv
+PH14,sr-Latn,Koliko ukupno stanovnika živi u novim zonama čija je najbliža stanica udaljena više od 500 m?,6900,number,new_zones.geojson;stops.txt
+PH15,sr-Latn,Koja je stanica najbliža novoj zoni Dardania e Re?,Dardania 2,text,new_zones.geojson;stops.txt
+PH16,sr-Cyrl,Колико је возила у просеку прошло кроз раскрсницу Булевар Бил Клинтон - Фехми Агани између 8 и 9 часова?,879.1,number,traffic_counts.csv
+PH17,sr-Cyrl,Колико је укупно притужби поднето за линију 2?,16,number,complaints.csv
+PH18,sr-Cyrl,Колико станица има линија 2?,9,number,trips.txt;stop_times.txt
+PH19,sr-Cyrl,У колико часова полази последњи аутобус линије 4 из Гермије?,21:27,text,trips.txt;stop_times.txt;stops.txt
+PH20,sr-Cyrl,Колико путника дневно превезе линија 1?,insufficient information,insufficient,
+PH21,en,Which junction was the busiest by total vehicles over the two weeks of counts?,Bill Clinton,text,traffic_counts.csv
+PH22,en,How many line 4 buses leave Sheshi Nëna Terezë between 06:30 and 09:00 on a weekday?,6,number,trips.txt;stop_times.txt
+PH23,en,"Averaged over the monitored weeks, how many minutes late is a line 7 bus?",3.8,number,punctuality.csv
+PH24,en,How many complaints are about the condition of stops?,12,number,complaints.csv
+PH25,en,What percentage of all complaints were written in Albanian?,64.9,number,complaints.csv
+PH26,en,Which new residential zone has the most people living in it?,Dardania e Re,text,new_zones.geojson
+PH27,en,What was the worst weekly on-time percentage recorded for line 2?,60.9,number,punctuality.csv
+PH28,en,How many complaints have been filed about the Dragodan Veri stop?,9,number,complaints.csv
+PH29,en,How many buses are in the fleet and how old is the average vehicle?,insufficient information,insufficient,
+PH30,en,What was the average on-time share of line 5 during 2025?,insufficient information,insufficient,

@@ -1,0 +1,14 @@
+data/
+!demo/pristina/data/
+models/
+bin/
+.venv/
+__pycache__/
+*.pyc
+index/
+logs/
+.env
+submissions/
+tests/fixtures/
+demo/pristina/state/
+demo/pristina/work/

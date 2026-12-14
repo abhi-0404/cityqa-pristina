@@ -1,0 +1,33 @@
+stop_id,stop_name,stop_name_sr,stop_lat,stop_lon,synthetic
+S001,Sheshi Nëna Terezë,Trg Majke Terezije,42.660000,21.165500,true
+S002,Stacioni i Autobusëve,Autobuska stanica,42.656700,21.151500,true
+S003,QKUK Spitali,Klinički centar,42.648000,21.158500,true
+S004,Universiteti,Univerzitet,42.656000,21.160000,true
+S005,Dardania 1,,42.669000,21.154500,true
+S006,Dardania 2,,42.671500,21.156000,true
+S007,Arbëria,,42.674000,21.160000,true
+S008,Kalabria,,42.673500,21.169000,true
+S009,Bregu i Diellit,,42.669000,21.174000,true
+S010,Ulpiana,,42.649500,21.170000,true
+S011,Ulpiana Lindje,,42.647500,21.174500,true
+S012,Mati 1,,42.662500,21.178000,true
+S013,Mati 2,,42.664000,21.183000,true
+S014,Matiçan,,42.651000,21.193000,true
+S015,Gërmia,,42.666000,21.196000,true
+S016,Hajvalia Qendra,,42.684500,21.208000,true
+S017,Hajvalia Shkolla,,42.687000,21.201000,true
+S018,Dragodan,,42.659500,21.145000,true
+S019,Dragodan Veri,,42.664000,21.141000,true
+S020,Lakrishta,,42.669000,21.133000,true
+S021,Veternik Qendra,,42.653000,21.112000,true
+S022,Veternik Lindje,,42.653500,21.125000,true
+S023,Fushë Kosovë Stacioni,,42.635000,21.097000,true
+S024,Fushë Kosovë Qendra,,42.639500,21.104000,true
+S025,Aktash,,42.643000,21.156000,true
+S026,Prishtina e Re,,42.642000,21.170000,true
+S027,Sunny Hill,,42.645500,21.149000,true
+S028,Çagllavica,Čaglavica,42.604000,21.150000,true
+S029,Graçanica,Gračanica,42.602000,21.193000,true
+S030,Fakulteti Teknik,Tehnički fakultet,42.653000,21.155000,true
+S031,Tregu i Gjelbër,Zelena pijaca,42.663000,21.161000,true
+S032,Stadiumi,Stadion,42.666000,21.159000,true

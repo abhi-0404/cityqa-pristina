@@ -1,0 +1,866 @@
+route_id,service_id,trip_id,trip_headsign,direction_id,synthetic
+L1,WEEKDAY,L1_0_0530,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0545,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0600,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0615,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0630,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0638,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0646,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0654,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0702,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0710,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0718,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0726,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0734,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0742,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0750,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0758,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0806,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0814,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0822,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0830,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0838,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0846,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0854,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0902,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0917,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0932,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_0947,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1002,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1017,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1032,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1047,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1102,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1117,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1132,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1147,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1202,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1217,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1232,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1247,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1302,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1317,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1332,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1347,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1402,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1417,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1432,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1447,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1502,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1517,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1532,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1540,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1548,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1556,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1604,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1612,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1620,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1628,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1636,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1644,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1652,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1700,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1708,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1716,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1724,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1732,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1740,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1748,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1756,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1804,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1819,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1834,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1849,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1904,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1919,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1934,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_1949,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_2004,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_2019,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_2034,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_2049,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_2104,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_0_2119,Bregu i Diellit,0,true
+L1,WEEKDAY,L1_1_0532,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0547,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0602,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0617,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0632,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0640,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0648,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0656,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0704,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0712,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0720,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0728,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0736,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0744,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0752,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0800,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0808,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0816,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0824,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0832,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0840,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0848,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0856,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0904,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0919,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0934,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_0949,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1004,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1019,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1034,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1049,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1104,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1119,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1134,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1149,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1204,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1219,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1234,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1249,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1304,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1319,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1334,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1349,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1404,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1419,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1434,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1449,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1504,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1519,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1534,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1542,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1550,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1558,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1606,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1614,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1622,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1630,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1638,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1646,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1654,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1702,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1710,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1718,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1726,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1734,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1742,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1750,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1758,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1806,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1821,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1836,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1851,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1906,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1921,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1936,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_1951,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_2006,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_2021,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_2036,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_2051,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_2106,Stacioni i Autobusëve,1,true
+L1,WEEKDAY,L1_1_2121,Stacioni i Autobusëve,1,true
+L2,WEEKDAY,L2_0_0533,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_0553,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_0613,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_0633,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_0643,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_0653,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_0703,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_0713,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_0723,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_0733,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_0743,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_0753,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_0803,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_0813,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_0823,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_0833,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_0843,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_0853,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_0903,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_0923,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_0943,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1003,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1023,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1043,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1103,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1123,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1143,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1203,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1223,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1243,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1303,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1323,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1343,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1403,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1423,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1443,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1503,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1523,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1543,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1553,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1603,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1613,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1623,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1633,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1643,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1653,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1703,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1713,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1723,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1733,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1743,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1753,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1803,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1823,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1843,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1903,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1923,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_1943,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_2003,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_2023,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_2043,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_2103,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_0_2123,Ulpiana Lindje,0,true
+L2,WEEKDAY,L2_1_0535,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_0555,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_0615,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_0635,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_0645,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_0655,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_0705,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_0715,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_0725,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_0735,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_0745,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_0755,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_0805,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_0815,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_0825,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_0835,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_0845,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_0855,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_0905,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_0925,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_0945,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1005,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1025,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1045,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1105,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1125,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1145,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1205,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1225,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1245,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1305,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1325,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1345,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1405,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1425,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1445,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1505,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1525,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1545,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1555,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1605,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1615,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1625,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1635,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1645,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1655,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1705,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1715,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1725,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1735,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1745,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1755,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1805,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1825,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1845,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1905,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1925,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_1945,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_2005,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_2025,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_2045,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_2105,Sheshi Nëna Terezë,1,true
+L2,WEEKDAY,L2_1_2125,Sheshi Nëna Terezë,1,true
+L3,WEEKDAY,L3_0_0536,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_0556,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_0616,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_0636,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_0648,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_0700,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_0712,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_0724,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_0736,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_0748,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_0800,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_0812,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_0824,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_0836,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_0848,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_0900,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_0920,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_0940,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1000,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1020,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1040,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1100,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1120,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1140,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1200,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1220,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1240,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1300,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1320,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1340,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1400,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1420,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1440,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1500,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1520,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1540,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1552,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1604,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1616,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1628,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1640,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1652,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1704,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1716,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1728,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1740,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1752,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1804,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1824,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1844,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1904,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1924,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_1944,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_2004,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_2024,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_2044,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_2104,Veternik Qendra,0,true
+L3,WEEKDAY,L3_0_2124,Veternik Qendra,0,true
+L3,WEEKDAY,L3_1_0538,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_0558,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_0618,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_0638,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_0650,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_0702,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_0714,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_0726,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_0738,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_0750,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_0802,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_0814,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_0826,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_0838,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_0850,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_0902,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_0922,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_0942,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1002,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1022,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1042,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1102,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1122,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1142,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1202,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1222,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1242,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1302,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1322,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1342,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1402,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1422,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1442,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1502,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1522,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1542,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1554,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1606,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1618,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1630,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1642,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1654,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1706,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1718,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1730,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1742,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1754,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1806,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1826,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1846,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1906,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1926,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_1946,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_2006,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_2026,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_2046,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_2106,Stacioni i Autobusëve,1,true
+L3,WEEKDAY,L3_1_2126,Stacioni i Autobusëve,1,true
+L4,WEEKDAY,L4_0_0530,Gërmia,0,true
+L4,WEEKDAY,L4_0_0610,Gërmia,0,true
+L4,WEEKDAY,L4_0_0650,Gërmia,0,true
+L4,WEEKDAY,L4_0_0715,Gërmia,0,true
+L4,WEEKDAY,L4_0_0740,Gërmia,0,true
+L4,WEEKDAY,L4_0_0805,Gërmia,0,true
+L4,WEEKDAY,L4_0_0830,Gërmia,0,true
+L4,WEEKDAY,L4_0_0855,Gërmia,0,true
+L4,WEEKDAY,L4_0_0920,Gërmia,0,true
+L4,WEEKDAY,L4_0_1000,Gërmia,0,true
+L4,WEEKDAY,L4_0_1040,Gërmia,0,true
+L4,WEEKDAY,L4_0_1120,Gërmia,0,true
+L4,WEEKDAY,L4_0_1200,Gërmia,0,true
+L4,WEEKDAY,L4_0_1240,Gërmia,0,true
+L4,WEEKDAY,L4_0_1320,Gërmia,0,true
+L4,WEEKDAY,L4_0_1400,Gërmia,0,true
+L4,WEEKDAY,L4_0_1440,Gërmia,0,true
+L4,WEEKDAY,L4_0_1520,Gërmia,0,true
+L4,WEEKDAY,L4_0_1600,Gërmia,0,true
+L4,WEEKDAY,L4_0_1625,Gërmia,0,true
+L4,WEEKDAY,L4_0_1650,Gërmia,0,true
+L4,WEEKDAY,L4_0_1715,Gërmia,0,true
+L4,WEEKDAY,L4_0_1740,Gërmia,0,true
+L4,WEEKDAY,L4_0_1805,Gërmia,0,true
+L4,WEEKDAY,L4_0_1845,Gërmia,0,true
+L4,WEEKDAY,L4_0_1925,Gërmia,0,true
+L4,WEEKDAY,L4_0_2005,Gërmia,0,true
+L4,WEEKDAY,L4_0_2045,Gërmia,0,true
+L4,WEEKDAY,L4_0_2125,Gërmia,0,true
+L4,WEEKDAY,L4_1_0532,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_0612,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_0652,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_0717,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_0742,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_0807,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_0832,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_0857,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_0922,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_1002,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_1042,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_1122,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_1202,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_1242,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_1322,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_1402,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_1442,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_1522,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_1602,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_1627,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_1652,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_1717,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_1742,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_1807,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_1847,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_1927,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_2007,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_2047,Sheshi Nëna Terezë,1,true
+L4,WEEKDAY,L4_1_2127,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_0_0539,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_0559,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_0619,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_0639,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_0649,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_0659,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_0709,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_0719,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_0729,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_0739,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_0749,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_0759,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_0809,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_0819,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_0829,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_0839,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_0849,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_0859,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_0909,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_0929,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_0949,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1009,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1029,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1049,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1109,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1129,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1149,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1209,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1229,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1249,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1309,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1329,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1349,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1409,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1429,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1449,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1509,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1529,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1549,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1559,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1609,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1619,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1629,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1639,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1649,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1659,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1709,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1719,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1729,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1739,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1749,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1759,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1809,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1829,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1849,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1909,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1929,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_1949,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_2009,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_2029,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_2049,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_2109,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_0_2129,Hajvalia Qendra,0,true
+L5,WEEKDAY,L5_1_0541,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_0601,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_0621,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_0641,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_0651,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_0701,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_0711,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_0721,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_0731,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_0741,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_0751,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_0801,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_0811,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_0821,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_0831,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_0841,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_0851,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_0901,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_0921,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_0941,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1001,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1021,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1041,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1101,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1121,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1141,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1201,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1221,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1241,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1301,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1321,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1341,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1401,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1421,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1441,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1501,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1521,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1541,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1551,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1601,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1611,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1621,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1631,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1641,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1651,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1701,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1711,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1721,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1731,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1741,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1751,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1801,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1821,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1841,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1901,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1921,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_1941,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_2001,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_2021,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_2041,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_2101,Sheshi Nëna Terezë,1,true
+L5,WEEKDAY,L5_1_2121,Sheshi Nëna Terezë,1,true
+L6,WEEKDAY,L6_0_0542,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_0607,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_0632,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_0644,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_0656,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_0708,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_0720,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_0732,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_0744,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_0756,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_0808,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_0820,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_0832,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_0844,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_0856,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_0908,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_0933,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_0958,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1023,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1048,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1113,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1138,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1203,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1228,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1253,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1318,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1343,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1408,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1433,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1458,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1523,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1548,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1600,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1612,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1624,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1636,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1648,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1700,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1712,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1724,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1736,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1748,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1800,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1825,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1850,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1915,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_1940,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_2005,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_2030,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_2055,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_0_2120,Sheshi Nëna Terezë,0,true
+L6,WEEKDAY,L6_1_0544,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_0609,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_0634,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_0646,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_0658,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_0710,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_0722,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_0734,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_0746,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_0758,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_0810,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_0822,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_0834,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_0846,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_0858,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_0910,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_0935,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1000,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1025,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1050,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1115,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1140,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1205,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1230,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1255,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1320,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1345,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1410,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1435,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1500,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1525,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1550,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1602,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1614,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1626,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1638,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1650,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1702,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1714,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1726,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1738,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1750,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1802,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1827,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1852,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1917,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_1942,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_2007,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_2032,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_2057,Fushë Kosovë Stacioni,1,true
+L6,WEEKDAY,L6_1_2122,Fushë Kosovë Stacioni,1,true
+L7,WEEKDAY,L7_0_0545,Çagllavica,0,true
+L7,WEEKDAY,L7_0_0615,Çagllavica,0,true
+L7,WEEKDAY,L7_0_0645,Çagllavica,0,true
+L7,WEEKDAY,L7_0_0657,Çagllavica,0,true
+L7,WEEKDAY,L7_0_0709,Çagllavica,0,true
+L7,WEEKDAY,L7_0_0721,Çagllavica,0,true
+L7,WEEKDAY,L7_0_0733,Çagllavica,0,true
+L7,WEEKDAY,L7_0_0745,Çagllavica,0,true
+L7,WEEKDAY,L7_0_0757,Çagllavica,0,true
+L7,WEEKDAY,L7_0_0809,Çagllavica,0,true
+L7,WEEKDAY,L7_0_0821,Çagllavica,0,true
+L7,WEEKDAY,L7_0_0833,Çagllavica,0,true
+L7,WEEKDAY,L7_0_0845,Çagllavica,0,true
+L7,WEEKDAY,L7_0_0857,Çagllavica,0,true
+L7,WEEKDAY,L7_0_0909,Çagllavica,0,true
+L7,WEEKDAY,L7_0_0939,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1009,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1039,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1109,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1139,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1209,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1239,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1309,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1339,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1409,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1439,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1509,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1539,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1551,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1603,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1615,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1627,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1639,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1651,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1703,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1715,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1727,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1739,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1751,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1803,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1833,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1903,Çagllavica,0,true
+L7,WEEKDAY,L7_0_1933,Çagllavica,0,true
+L7,WEEKDAY,L7_0_2003,Çagllavica,0,true
+L7,WEEKDAY,L7_0_2033,Çagllavica,0,true
+L7,WEEKDAY,L7_0_2103,Çagllavica,0,true
+L7,WEEKDAY,L7_1_0547,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_0617,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_0647,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_0659,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_0711,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_0723,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_0735,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_0747,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_0759,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_0811,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_0823,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_0835,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_0847,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_0859,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_0911,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_0941,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1011,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1041,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1111,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1141,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1211,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1241,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1311,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1341,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1411,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1441,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1511,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1541,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1553,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1605,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1617,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1629,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1641,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1653,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1705,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1717,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1729,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1741,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1753,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1805,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1835,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1905,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_1935,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_2005,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_2035,Sheshi Nëna Terezë,1,true
+L7,WEEKDAY,L7_1_2105,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_0_0548,Graçanica,0,true
+L8,WEEKDAY,L8_0_0618,Graçanica,0,true
+L8,WEEKDAY,L8_0_0648,Graçanica,0,true
+L8,WEEKDAY,L8_0_0703,Graçanica,0,true
+L8,WEEKDAY,L8_0_0718,Graçanica,0,true
+L8,WEEKDAY,L8_0_0733,Graçanica,0,true
+L8,WEEKDAY,L8_0_0748,Graçanica,0,true
+L8,WEEKDAY,L8_0_0803,Graçanica,0,true
+L8,WEEKDAY,L8_0_0818,Graçanica,0,true
+L8,WEEKDAY,L8_0_0833,Graçanica,0,true
+L8,WEEKDAY,L8_0_0848,Graçanica,0,true
+L8,WEEKDAY,L8_0_0903,Graçanica,0,true
+L8,WEEKDAY,L8_0_0933,Graçanica,0,true
+L8,WEEKDAY,L8_0_1003,Graçanica,0,true
+L8,WEEKDAY,L8_0_1033,Graçanica,0,true
+L8,WEEKDAY,L8_0_1103,Graçanica,0,true
+L8,WEEKDAY,L8_0_1133,Graçanica,0,true
+L8,WEEKDAY,L8_0_1203,Graçanica,0,true
+L8,WEEKDAY,L8_0_1233,Graçanica,0,true
+L8,WEEKDAY,L8_0_1303,Graçanica,0,true
+L8,WEEKDAY,L8_0_1333,Graçanica,0,true
+L8,WEEKDAY,L8_0_1403,Graçanica,0,true
+L8,WEEKDAY,L8_0_1433,Graçanica,0,true
+L8,WEEKDAY,L8_0_1503,Graçanica,0,true
+L8,WEEKDAY,L8_0_1533,Graçanica,0,true
+L8,WEEKDAY,L8_0_1548,Graçanica,0,true
+L8,WEEKDAY,L8_0_1603,Graçanica,0,true
+L8,WEEKDAY,L8_0_1618,Graçanica,0,true
+L8,WEEKDAY,L8_0_1633,Graçanica,0,true
+L8,WEEKDAY,L8_0_1648,Graçanica,0,true
+L8,WEEKDAY,L8_0_1703,Graçanica,0,true
+L8,WEEKDAY,L8_0_1718,Graçanica,0,true
+L8,WEEKDAY,L8_0_1733,Graçanica,0,true
+L8,WEEKDAY,L8_0_1748,Graçanica,0,true
+L8,WEEKDAY,L8_0_1803,Graçanica,0,true
+L8,WEEKDAY,L8_0_1833,Graçanica,0,true
+L8,WEEKDAY,L8_0_1903,Graçanica,0,true
+L8,WEEKDAY,L8_0_1933,Graçanica,0,true
+L8,WEEKDAY,L8_0_2003,Graçanica,0,true
+L8,WEEKDAY,L8_0_2033,Graçanica,0,true
+L8,WEEKDAY,L8_0_2103,Graçanica,0,true
+L8,WEEKDAY,L8_1_0550,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_0620,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_0650,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_0705,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_0720,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_0735,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_0750,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_0805,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_0820,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_0835,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_0850,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_0905,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_0935,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1005,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1035,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1105,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1135,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1205,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1235,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1305,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1335,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1405,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1435,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1505,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1535,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1550,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1605,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1620,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1635,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1650,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1705,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1720,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1735,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1750,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1805,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1835,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1905,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_1935,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_2005,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_2035,Sheshi Nëna Terezë,1,true
+L8,WEEKDAY,L8_1_2105,Sheshi Nëna Terezë,1,true
